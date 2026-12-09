@@ -1,0 +1,12 @@
+{
+  "name": "frontend-master-local",
+  "description": "Local marketplace for the Frontend Master plugin",
+  "owner": { "name": "keerthi" },
+  "plugins": [
+    {
+      "name": "frontend-master",
+      "source": "./",
+      "description": "Design-first frontend and cinematic 3D website development"
+    }
+  ]
+}

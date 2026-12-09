@@ -1,0 +1,6 @@
+{
+  "name": "frontend-master",
+  "version": "1.2.0",
+  "description": "Design-first frontend development, including cinematic 3D websites with Three.js, React Three Fiber, GSAP and custom shaders",
+  "author": { "name": "keerthi" }
+}
