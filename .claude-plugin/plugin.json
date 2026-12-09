@@ -1,6 +1,16 @@
 {
   "name": "frontend-master",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Design-first frontend development, including cinematic 3D websites with Three.js, React Three Fiber, GSAP and custom shaders",
-  "author": { "name": "keerthi" }
+  "author": {
+    "name": "keerthi"
+  },
+  "repository": "https://github.com/Keerthi17072000/claude-frontend-master",
+  "keywords": [
+    "frontend",
+    "react",
+    "threejs",
+    "3d",
+    "design"
+  ]
 }

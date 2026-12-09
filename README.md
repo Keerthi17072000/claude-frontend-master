@@ -8,14 +8,27 @@ Design-first frontend plugin: requirements, visual preview, your approval, then 
 - `/frontend-master:create-design <idea>` - preview only
 - `/frontend-master:improve-website` - existing project
 
-## Install (terminal, also used by Claude Desktop's local Code sessions)
+## Install
+
+### Claude Code (terminal)
 
 ```bash
-claude plugin marketplace add ~/claude-frontend-master
+claude plugin marketplace add Keerthi17072000/claude-frontend-master
 claude plugin install frontend-master@frontend-master-local
 ```
 
-Try without installing: `claude --plugin-dir ~/claude-frontend-master`
+Restart the session, then type `/frontend-master:build-website`.
+
+### Claude Desktop
+
+The Code tab uses the same installed plugins, so run the two commands above.
+
+### Try without installing
+
+```bash
+git clone https://github.com/Keerthi17072000/claude-frontend-master
+claude --plugin-dir ./claude-frontend-master
+```
 
 ## Optional: paprika3d for 3D testing
 
